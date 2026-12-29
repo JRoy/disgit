@@ -20,7 +20,7 @@ disgit has the following optional environment variables that you can use to cust
 - `IGNORED_CHECK_RUNS` - A comma separated list of check run names that should be ignored
 - `DEBUG_PASTE` - Set to `true` to enable debug embeds.
 - `EXECUTE_MERGE_QUEUE_BRANCHES` - Set to `true` to unignore merge queue related branches.
-- `HIDE_DETAILS_BODY` - Set to `true` to omit the body of details tags from messages. This will cause just summary to be shown in the message.
+- `HIDE_DETAILS_BODY` - By default, disgit shows the contents of `<details>` blocks as Discord spoilers. Set this to `true` to show only the summary (or “Details” if empty). In descriptions and check output, the summary links to the original GitHub item when a URL is available.
 
 ## Supported Events
 The following webhook events are supported as of now;

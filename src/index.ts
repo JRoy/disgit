@@ -275,7 +275,7 @@ function buildEmbedBody(
         url,
         description:
           description ?
-            truncate(description, 1000, env.hideDetailsBody)
+            truncate(description, 1000, env.hideDetailsBody, url)
           : undefined,
         author: {
           name: truncate(sender.login, 255, env.hideDetailsBody),
@@ -876,7 +876,7 @@ function buildCheck(
   if (output.title != null) {
     fields.push({
       name: 'Output Title',
-      value: truncate(output.title, 1000, env.hideDetailsBody)!,
+      value: truncate(output.title, 1000, env.hideDetailsBody, html_url)!,
       inline: true,
     });
   }
@@ -884,7 +884,7 @@ function buildCheck(
   if (output.summary != null) {
     fields.push({
       name: 'Output Summary',
-      value: truncate(output.summary, 1000, env.hideDetailsBody)!,
+      value: truncate(output.summary, 1000, env.hideDetailsBody, html_url)!,
       inline: false,
     });
   }

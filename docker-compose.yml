@@ -8,6 +8,7 @@ services:
             - IGNORED_USERS=${IGNORED_USERS}
             - IGNORED_PAYLOADS=${IGNORED_PAYLOADS}
             - DEBUG_PASTE=${DEBUG_PASTE}
+            - HIDE_DETAILS_BODY=${HIDE_DETAILS_BODY:-false}
         volumes:
             - ./.storage/cache:/worker/cache
         ports:
